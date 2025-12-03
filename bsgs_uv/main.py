@@ -104,6 +104,7 @@ def game_loop(w):
     start_time = time.time()
     delta = 1.0  # displays the frame rate every 1 second
     counter = 0
+    print(dir(w))
     while w.running():
         with BeginDrawing():
             # for x in range(width):

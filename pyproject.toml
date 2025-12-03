@@ -4,9 +4,9 @@ version = "0.1.0"
 description = ""
 authors = ["Axel Sanner <axl@uio.no>"]
 readme = "README.md"
-packages = [ { include = "**/*.so", from = "/home/axl/src/c/bsgs/build/bsgs" }]
+packages = [ { include = "**/*.so", from = "/home/axl/src/C/bsgs/build/bsgs" }]
 # packages = [ { include = "**/*.so", from = "/home/axl/src/c/bsgs_nanobind/build" }]
-requires-python = ">=3.14"
+requires-python = ">=3.12,<3.13"
 
 dependencies = [
     "bsgs",
@@ -16,4 +16,4 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-bsgs = { path = "../../c/bsgs/build", editable = true }
+bsgs = { path = "../../C/bsgs/build", editable = true }
